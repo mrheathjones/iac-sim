@@ -5,6 +5,6 @@ resource "local_file" "hello" {
 }
 
 resource "local_file" "disk_check" {
-    filename = "${path.module}/out/TF-SIM Disk Check.sh"
+  filename = "${path.module}/out/TF-SIM Disk Check.sh"
   content  = file("${path.module}/scripts/disk-check.sh")
 }
